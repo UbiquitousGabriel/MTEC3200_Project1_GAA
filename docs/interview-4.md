@@ -4,7 +4,7 @@
 **Date submitted:** 2026-12-16
 **Format:** self-administered written questionnaire (not a live conversation)
 **Consent:** Yes, recorded on the form
-**Relationship:** “Other”: outside-circle status not confirmed
+**Relationship:** outside my circle, confirmed by Gabriel on 2026-12-16 (marked “Other” on the form)
 
 Summaries are de-identified. Quotes are short and in the participant's own words. The raw export is kept private.
 

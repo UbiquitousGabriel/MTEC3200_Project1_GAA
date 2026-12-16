@@ -7,7 +7,7 @@
 | Requirement | Evidence | Status |
 |---|---|---|
 | 3–5 interviews | `docs/interview-1.md` … `interview-5.md` (5) | ✅ count met |
-| At least half outside my friend group | I3 and I5 are personal circle; I4 “Other”; I1 and I2 not recorded | ⛔ not shown. Confirm relationships or recruit more |
+| At least half outside my friend group | I4 outside (confirmed 2026-12-16); I3 and I5 personal circle; I1 and I2 not recorded | ⛔ 1 of 5. Half would need 3 |
 | Target users (UU) | No UU participant | ⚠️ documented as a hypothesis (`research-plan.md`) |
 | Research plan, questions, self-log | `docs/research-plan.md`, routine audits | ⚠️ no dated self-log exists, and none was invented |
 | Synthesis, affinity map, insights, persona, POV, HMW | `docs/synthesis.md`, `affinity-map.md/.png`, `insight-statements.md`, `persona.md`, `pov.md` | ✅ |
