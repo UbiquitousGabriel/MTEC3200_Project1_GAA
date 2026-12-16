@@ -15,7 +15,7 @@ MTEC3200 · Project 1: Everyday Tools · Gabriel A. Aguilar
 | Deliverable (brief / rubric) | Where it is |
 |---|---|
 | **Live app** | [mtec-3200-project1-gaa.vercel.app](https://mtec-3200-project1-gaa.vercel.app) |
-| **Research:** routine audit, What / How / Why, research plan | [Routine audit](docs/Routine%20Audit%20(Part%201)%20-%20Gabriel%20Aguilar.md) · [What / How / Why](docs/what-how-why.md) · [Research plan](docs/research-plan.md) |
+| **Research:** routine audit, What / How / Why, research plan | [Routine audit](docs/Routine%20Audit%20%28Part%201%29%20-%20Gabriel%20Aguilar.md) · [What / How / Why](docs/what-how-why.md) · [Research plan](docs/research-plan.md) |
 | **Research:** interviews | [Interview 1](docs/interview-1.md) · [2](docs/interview-2.md) · [3](docs/interview-3.md) · [4](docs/interview-4.md) · [5](docs/interview-5.md) |
 | **Synthesis:** affinity map, insights, persona, POV and HMW | [Synthesis](docs/synthesis.md) · [Affinity map](docs/affinity-map.png) ([notes](docs/affinity-map.md)) · [Insights](docs/insight-statements.md) · [Persona](docs/persona.md) · [POV and HMW](docs/pov.md) · [Problem statement](docs/problem-statement.md) |
 | **Ideation and MVP** | [Ideas](docs/ideas.md) · [MVP](docs/mvp.md) |
