@@ -67,3 +67,5 @@ Milestones refer to `PRD.md`.
 - No app code changed. `npm ci`, lint and build pass; reader flow checks pass.
 
 - 2026-12-16 (later): added interview 6 and a second wireframe review (I6) from Research Journeys.
+
+- 2026-12-16 (third export): no new Chalice Reader data. All Chalice submissions in this export were already recorded (interviews 3, 4, 5 and 6; wireframe reviews 1 and 2). A test entry (all answers "Test", 32 seconds) was left out.
