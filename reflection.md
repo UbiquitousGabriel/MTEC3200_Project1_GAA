@@ -4,17 +4,13 @@
 
 ## How I built it
 
-Walk through the main steps in your own words.
-
-1. **Found the problem.** I started with a routine audit and a What / How / Why exercise. The thing that kept coming up was that I don't feel like I practice my spirituality enough; by Sunday morning I'm usually running on no sleep after working or being out Saturday night. I interviewed two people, wrote a synthesis, and landed on a How Might We: how might we support young Unitarian Universalists in practicing between gatherings, on their own schedule? From nine brainstormed ideas I committed to one: a calm library of UU readings that is easy to scroll through.
+1. **Found the problem.** I started with a routine audit and a What / How / Why exercise. The thing that kept coming up was that I don't feel like I practice my spirituality enough; by Sunday morning I'm usually running on no sleep after working or being out Saturday night. I interviewed two people, wrote a synthesis, and landed on a How Might We: how might we support young Unitarian Universalists in practicing between gatherings, on their own schedule? From nine brainstormed ideas I committed to one: a calm library of UU readings that is easy to scroll through. Later I interviewed four more people (interviews 3–6, six in total), and the affinity map notes now include them (I6 is in italics because the image was made before that interview).
 2. **Scoped the MVP and wrote the spec.** In `docs/mvp.md` I listed the must-haves: a clean, legible reader with a hefty font; notes that save; a highlighter; a pop-out view; clear categories and topics; text settings; and toolbars that hide while you read. I made wireframes for every screen (library, topics, notes, reader, empty and error states) and turned them into a functional spec.
 3. **Built the content pipeline.** I scraped all 1,251 readings from the UUA WorshipWeb library with a script that runs in the browser console on uua.org, then converted every reading from HTML to Markdown with a YAML header (title, type, authors, date, source, tags, url). That conversion runs automatically before every dev and build, both on my machine and on Vercel.
 4. **Built the app in Next.js.** Library page with search, category chips and a topic filter; a Topics page; the Reader with font, size, spacing, width and page color settings, a four-color highlighter, notes that autosave, a pop-out window and a toolbar that slides away after a few seconds; and a My notes page. Everything saves to the browser's localStorage. All 1,251 reading pages are pre-built.
 5. **Wrote the PRD and context files, then restyled with DaisyUI.** For Class 6 I wrote `PRD.md` from my research, added `AGENTS.md`, `PROGRESS.md`, `docs/components.md` and a set of skills so a fresh AI session knows the project. I moved the app to the repo root, installed DaisyUI with my own `chalice` themes, and restyled every screen with DaisyUI components. Deployed through GitHub and Vercel.
 
 ## Working with AI
-
-Give two or three examples.
 
 **Example 1**
 - **What I asked:** "Start building the MVP. Sort through uua.org/worship/words/readings, download everything, convert to MD, do the MVP. Use Vercel as the class says."
@@ -26,7 +22,7 @@ Give two or three examples.
 - **What came back:** A full PRD in the template's sections, with "Done when" checks for every milestone and a list of open questions for me to answer.
 - **What I changed:** I answered the open questions myself, and those answers changed the plan: keep the "practice between Sundays" framing; notes stay on one device; add a daily reading and narration with two calm, natural voices; re-scrape on every deploy. Those became Milestones 5 through 7. I also had it check the PRD against the Class 6 board, which said a PRD needs user flows that connect screens, so a User flows section was added.
 
-**Example 3** *(optional)*
+**Example 3**
 - **What I asked:** To install DaisyUI as my component library and restyle every screen with it.
 - **What came back:** DaisyUI installed with custom themes, but it clashed with my Reader: the Reader already used `data-theme` for its page colors (Paper, White, Sepia, Night), and DaisyUI uses `data-theme` for its own themes too.
 - **What I changed:** We turned off DaisyUI's built-in themes and gave mine different names (`chalice` and `chalice-dark`), then made the Reader's page colors feed into DaisyUI so its buttons and panels match the page. Before and after screenshots of every page were compared to make sure nothing broke.
