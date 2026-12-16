@@ -14,11 +14,12 @@ The process started small, with people I knew. To reach more people, I built Res
 | I3 (P-9761CC74) | 2026-12-16 | written survey | personal circle | also gave wireframe feedback |
 | I4 (P-5C0E65AD) | 2026-12-16 | written survey | outside (confirmed by Gabriel) | also tested the live app |
 | I5 (P-EF75C241) | 2026-12-16 | written survey | personal circle | |
+| I6 (P-B56E993B) | 2026-12-16 | written survey | personal circle | also gave wireframe feedback |
 
 One test-only submission (all answers “Test”) is excluded.
 
 ## Gaps, stated honestly
-- **Outside my friend group:** the brief asks for at least half. 1 of 5 is outside (I4, confirmed by Gabriel on 2026-12-16). Two are personal circle and two are unrecorded.
+- **Outside my friend group:** the brief asks for at least half. 1 of 6 is outside (I4, confirmed by Gabriel on 2026-12-16). Three are personal circle (I3, I5, I6) and two are unrecorded (I1, I2).
 - **Target fit:** no participant identified as UU. The UU focus is my design hypothesis, not something this sample confirms.
 - **Self-observation log:** I don't have recorded self-observations. The routine audits (`docs/Routine Audit (Part 1)*.md`) are the only self-research on file.
 - The December responses came after the app was built, so they inform the evaluation and next steps rather than the original design.

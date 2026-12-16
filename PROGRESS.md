@@ -65,3 +65,5 @@ Milestones refer to `PRD.md`.
 - Removed a participant's first name from `interview-1.md`.
 - Filled the prompting-log blanks from Gabriel's own Dec 16 answers.
 - No app code changed. `npm ci`, lint and build pass; reader flow checks pass.
+
+- 2026-12-16 (later): added interview 6 and a second wireframe review (I6) from Research Journeys.

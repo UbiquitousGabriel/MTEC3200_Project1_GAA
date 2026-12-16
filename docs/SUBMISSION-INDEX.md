@@ -6,8 +6,8 @@
 
 | Requirement | Evidence | Status |
 |---|---|---|
-| 3–5 interviews | `docs/interview-1.md` … `interview-5.md` (5) | ✅ count met |
-| At least half outside my friend group | I4 outside (confirmed 2026-12-16); I3 and I5 personal circle; I1 and I2 not recorded | ⛔ 1 of 5. Half would need 3 |
+| 3–5 interviews | `docs/interview-1.md` … `interview-6.md` (6) | ✅ count met |
+| At least half outside my friend group | I4 outside (confirmed 2026-12-16); I3, I5 and I6 personal circle; I1 and I2 not recorded | ⛔ 1 of 6. Half would need 3 |
 | Target users (UU) | No UU participant | ⚠️ documented as a hypothesis (`research-plan.md`) |
 | Research plan, questions, self-log | `docs/research-plan.md`, routine audits | ⚠️ no dated self-log exists, and none was invented |
 | Synthesis, affinity map, insights, persona, POV, HMW | `docs/synthesis.md`, `affinity-map.md/.png`, `insight-statements.md`, `persona.md`, `pov.md` | ✅ |
@@ -15,7 +15,7 @@
 | Design rationale (Norman) | `docs/design-rationale.md` | ✅ |
 | Figma | none exists; wireframes were made with hand sketches plus Claude Design | ⛔ not made in Figma (stated honestly) |
 | Copilot Agent Mode / Codespaces | Claude Code was used instead | ⚠️ disclosed in `design-rationale.md` |
-| Feedback and testing | `docs/wireframe-feedback.md` (I3), `docs/usability-test.md` (I4, completed with help) | ✅ recorded; suggestions not built |
+| Feedback and testing | `docs/wireframe-feedback.md` (I3, I6), `docs/usability-test.md` (I4, completed with help) | ✅ recorded; suggestions not built |
 | Prompting log | `docs/prompting-log.md` (blanks filled from Gabriel's Dec 16 answers) | ✅ |
 | Reflection | `reflection.md` | ✅ |
 | Code defense | `docs/defense-guide.md` | ✅ |
