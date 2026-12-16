@@ -1,6 +1,6 @@
 # Interview Notes
 
-**Participant:** Meg
+**Participant:** I1 (first name removed for privacy)
 
 **Date:** September 15, 2026
 

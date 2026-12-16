@@ -58,3 +58,10 @@ Milestones refer to `PRD.md`.
 
 - 4 readings have broken or blocked pages on uua.org, so they only show the listing summary.
 - Notes and highlights stay on one device (by design for the MVP).
+
+
+## 2026-12-16 — Final evidence pass
+- Added interviews 3–5, wireframe feedback, usability test, research plan, affinity map (md + png), insights, persona, POV/HMW, design rationale, defense guide and submission index.
+- Removed a participant's first name from `interview-1.md`.
+- Filled the prompting-log blanks from Gabriel's own Dec 16 answers.
+- No app code changed. `npm ci`, lint and build pass; reader flow checks pass.

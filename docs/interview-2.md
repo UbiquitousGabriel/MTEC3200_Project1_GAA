@@ -1,8 +1,8 @@
 # Interview Notes
 
-**Participant:** [Participant name/initial not provided in text]
+**Participant:** I2
 
-**Date:** [Date not provided in text]
+**Date:** not recorded
 
 ## Questions & Answers
 

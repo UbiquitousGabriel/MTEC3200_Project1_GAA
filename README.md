@@ -8,6 +8,8 @@ toolbar that gets out of the way.
 
 MTEC3200 · Project 1: Everyday Tools · Gabriel A. Aguilar
 
+**Live app:** https://mtec-3200-project1-gaa.vercel.app · **Submission index and status:** [`docs/SUBMISSION-INDEX.md`](docs/SUBMISSION-INDEX.md) · **Code defense guide:** [`docs/defense-guide.md`](docs/defense-guide.md)
+
 ## Run it
 
 ```bash

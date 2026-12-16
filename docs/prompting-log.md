@@ -44,13 +44,10 @@ scaffold before writing code.
      `mark.hl-yellow` only, so the buttons (not `<mark>`s) got no color.
 
 **What I changed / decided**
-- _(fill in: anything you'd change about the look, the name "Chalice Reader",
-  default font size, etc.)_
+- Not recorded at the time.
 
 **What I understood**
-- _(fill in, in your own words — e.g. how `paintHighlights` uses character
-  offsets; why reading pages are static but the home page is dynamic; where
-  notes are stored and why they don't sync between devices.)_
+- *(Gabriel, written Dec 16, 2026)* The website uses Next.js to show and organize the readings. When you search or browse a topic, the app filters the content to match. Each reading has a unique identifier that lets Next.js generate its own page. React state handles what you do while reading, and settings are stored in localStorage so they last between sessions.
 
 ---
 
@@ -94,8 +91,14 @@ said "Do everything you can."
    changes it.
 
 **What I changed / decided**
-- _(fill in)_
+- Not recorded at the time.
 
 **What I understood**
-- _(fill in, in your own words — e.g. what each context file is for, why
-  DaisyUI's `data-theme` clashed with the Reader, what a user flow is.)_
+- *(Gabriel, written Dec 16, 2026)* One of the more frustrating parts was moving from plain Tailwind CSS to DaisyUI. The assignment called for a component library, but I had already built my own buttons, and when I switched, the old styling kept loading.
+
+
+---
+
+## How I actually worked (Gabriel, written Dec 16, 2026)
+
+The most important part of my process was talking into my phone, sending the transcript to Google Gemini, and having it write a formal prompt for Claude every time. That kept the prompt optimized for an AI while preserving what I meant. When I realized I'd need to pull the readings from the official UUA website, I explained how I wanted it done and how to handle failures. I built almost everything in Claude Code. Exact prompt texts and dates for most sessions weren't saved.
