@@ -6,8 +6,8 @@
 
 | Requirement | Evidence | Status |
 |---|---|---|
-| 3–5 interviews | `docs/interview-1.md` … `interview-6.md` (6) | ✅ count met |
-| At least half outside my friend group | I4 outside (confirmed 2026-12-16); I3, I5 and I6 personal circle; I1 and I2 not recorded | ⛔ 1 of 6. Half would need 3 |
+| 3–5 interviews | `docs/interview-1.md` … `interview-7.md` (7) | ✅ count met |
+| At least half outside my friend group | I4 outside (confirmed 2026-12-16); I7 outside (marked on the form); I3, I5 and I6 personal circle; I1 and I2 not recorded | ⛔ 2 of 7. Half would need 4 |
 | Target users (UU) | No UU participant | ⚠️ documented as a hypothesis (`research-plan.md`) |
 | Research plan, questions, self-log | `docs/research-plan.md`, routine audits | ⚠️ no dated self-log exists, and none was invented |
 | Synthesis, affinity map, insights, persona, POV, HMW | `docs/synthesis.md`, `affinity-map.md/.png`, `insight-statements.md`, `persona.md`, `pov.md` | ✅ |

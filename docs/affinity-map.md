@@ -1,6 +1,6 @@
 # Affinity map
 
-Visual: [`affinity-map.png`](affinity-map.png). 20 notes from I1–I5 plus the wireframe and usability feedback, grouped as “I” statements. Every note is traceable to a participant code. I6 (added later on Dec 16) appears below in *italics*; the image predates it.
+Visual: [`affinity-map.png`](affinity-map.png). 20 notes from I1–I5 plus the wireframe and usability feedback, grouped as “I” statements. Every note is traceable to a participant code. I6 (added later on Dec 16) appears below in *italics*; the image predates it. I7 (added later, outside my circle) is not in the notes yet.
 
 1. **“My practice isn't tied to a building”**: I1 (“church isn't the building”), I1 (fellowship any day), I2 (would go another day or evening), I5 (goes outside to step back)
 2. **“I reflect through music, writing and reading”**: I3 (journals, writes songs), I5 (a collection of personal songs), I4 (reflects after conflicts), I5 (reads widely and writes their own life), *I6 (finds spiritual echoes in art, music and film)*
